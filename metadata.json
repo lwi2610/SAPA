@@ -1,0 +1,6 @@
+{
+  "name": "Sa Pa Ký Sự",
+  "description": "Cẩm nang du lịch, lịch sử, ẩm thực vùng cao và trò chơi trắc nghiệm khám phá 3 địa danh nổi tiếng tại Sa Pa, Lào Cai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
